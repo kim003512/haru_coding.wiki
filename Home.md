@@ -9,5 +9,8 @@
 
 
 
-- 랭킹 조회
-  - [전체 사용자 랭킹 조회](https://github.com/kim003512/haru_coding/wiki/%EC%A0%84%EC%B2%B4-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%9E%AD%ED%82%B9-%EC%A1%B0%ED%9A%8C)
+- 조회
+
+  - [전체 사용자 랭킹](https://github.com/kim003512/haru_coding/wiki/%EC%A0%84%EC%B2%B4-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%9E%AD%ED%82%B9-%EC%A1%B0%ED%9A%8C)
+
+  - [모든 프로그래머 수](https://github.com/kim003512/haru_coding/wiki/%EB%AA%A8%EB%93%A0-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8-%EC%88%98-%EC%A1%B0%ED%9A%8C) 
