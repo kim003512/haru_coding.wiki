@@ -9,3 +9,5 @@
 
 
 
+- 랭킹 조회
+  - [전체 사용자 랭킹 조회](https://github.com/kim003512/haru_coding/wiki/%EC%A0%84%EC%B2%B4-%EC%82%AC%EC%9A%A9%EC%9E%90-%EB%9E%AD%ED%82%B9-%EC%A1%B0%ED%9A%8C)
