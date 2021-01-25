@@ -18,11 +18,13 @@
   - [모든 프로그래머 수](https://github.com/kim003512/haru_coding/wiki/%EB%AA%A8%EB%93%A0-%ED%94%84%EB%A1%9C%EA%B7%B8%EB%9E%98%EB%A8%B8-%EC%88%98-%EC%A1%B0%ED%9A%8C) 
 
   - [오답노트](https://github.com/kim003512/haru_coding/wiki/%EC%98%A4%EB%8B%B5%EB%85%B8%ED%8A%B8)
+  - 사용자 랭킹 
 
 
 
 - 변경
-  - [정답 상태 변경](https://github.com/kim003512/haru_coding/wiki/%EC%A0%95%EB%8B%B5-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD)
+  - [정답 상태 ](https://github.com/kim003512/haru_coding/wiki/%EC%A0%95%EB%8B%B5-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD)
+  - 회원 정보 
 
 
 
