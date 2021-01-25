@@ -23,3 +23,8 @@
 
 - 변경
   - [정답 상태 변경](https://github.com/kim003512/haru_coding/wiki/%EC%A0%95%EB%8B%B5-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD)
+
+
+
+- 등록
+  - [문제등록](https://github.com/kim003512/haru_coding/wiki/%EB%AC%B8%EC%A0%9C-%EB%93%B1%EB%A1%9D)
