@@ -24,7 +24,7 @@
 
 - 변경
   - [정답 상태 ](https://github.com/kim003512/haru_coding/wiki/%EC%A0%95%EB%8B%B5-%EC%83%81%ED%83%9C-%EB%B3%80%EA%B2%BD)
-  - 회원 정보 
+  - [회원 정보 ](https://github.com/kim003512/haru_coding/wiki/%ED%9A%8C%EC%9B%90-%EC%A0%95%EB%B3%B4-%EC%88%98%EC%A0%95)
   - [프로필 사진 ](https://github.com/kim003512/haru_coding/wiki/%ED%94%84%EB%A1%9C%ED%95%84%EC%88%98%EC%A0%95)
 
 
