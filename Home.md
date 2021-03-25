@@ -1,6 +1,6 @@
 ## HARU_CODING
 
-### BASE_URL:15.164.247.159:8081
+### BASE_URL:52.78.57.24:8080
 
 - 회원가입/로그인
   - [회원가입](https://github.com/kim003512/haru_coding/wiki/%ED%9A%8C%EC%9B%90%EA%B0%80%EC%9E%85)
